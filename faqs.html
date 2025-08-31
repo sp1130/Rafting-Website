@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - Shree Advanture Kolad</title>
+    <!-- fontawesome cdn link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- your main css (header + footer styles etc) -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- faq section css -->
+    <link rel="stylesheet" href="css/faqs.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">🙏 Shree Advanture Kolad</a>
+        <nav class="navbar">
+            <a href="home.html" class="active">home</a>
+            <a href="about.html">about us</a>
+            <a href="faqs.html">faqs</a>
+            <a href="blog.html">blog</a>
+            <a href="booking.html">booking</a>
+
+        </nav>
+        <div id="menu" class="fas fa-bars"></div>
+    </header>
+
+    <!-- Banner -->
+    <div class="heading-title" style="background: url(images/sub-header.jpg) no-repeat;">
+        <h1>Get All Your Answers</h1>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="second">
+        <div class="FAQ1">
+            <h5>Frequently Asked Questions</h5>
+
+
+            <div class="faq-item">
+                <button class="faq-question">Is River Rafting Safe in Kolad?
+                </button>
+                <div class="faq-answer">Yes! Kolad river rafting is done with utmost safety. Rafting sessions are guided
+                    by professionals trained and certified for the purpose. The participants wear life jackets, helmets,
+                    and are given safety instructions prior to proceeding with the activity. If you are a novice or an
+                    adventure lover, we have our Kolad river rafting package that offers you an exciting yet safe
+                    experience. We care about your safety!.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">What are the Kolad River Rafting Timings?</button>
+                <div class="faq-answer">🕒 Mostly, Rafting timings are dependent on Dam water release as its dam
+                    controlled river rafting activity. As of now, Water is released everyday morning at 8 AM.
+                    Sometimes, during monsoon water is released in the afternoon around 2 PM.
+                    Following are the Kolad River Rafting Slots or Batches:
+
+                    Batch – 7:30 AM reporting (All Days)
+                    Batch – 1:30 PM reporting (Only Weeeknds, in the month of July & Aug)</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Who can go for River Rafting?</button>
+                <div class="faq-answer">👨‍👩‍👧‍👦 Anyone above 14 years of age and physically fit can enjoy rafting.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Is Rafting Dangerous?</button>
+                <div class="faq-answer">⚠️ No, it is very safe with certified guides and safety gear.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Do I need to carry special equipment?</button>
+                <div class="faq-answer">🎒 No, all rafting gear (life jackets, helmets, paddles) is provided at the
+                    site.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">What if I don’t know swimming?</button>
+                <div class="faq-answer">🌊 Of course. Kundalika River Rafting is completely safe. We are providing you
+                    best quality Life Jackets and other gears as well. Even if you fell off from the raft, the Life
+                    Jacket will help you in float in the river.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Which is the best rafting season in Kundalika River?</button>
+                <div class="faq-answer">🍂 June to September (monsoon) is the best season for rafting.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">What is the difference between you and other rafting at Kolad?</button>
+                <div class="faq-answer">🍂 We answer this questions in 2 categories.
+                    <br>
+
+                    Our instructors are trained from Pioneer Institute of Uttarakhand and they are specialized in
+                    Rafting. They have experience of rafting in Kundalika river for more than 15 years. They are also
+                    expert in rescuing someone who falls of the raft. Thus, ensuring safety of every participants.
+                    We provide you state of the art equipment such as Helmets, Life Jackets & Paddles. This equipment is
+                    of best quality. We ensure that this equipment is replaced every season with new ones.
+                    So, when you’re rafting with us you can relax and enjoy.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question"> Is Free Cancellation available ?</button>
+                <div class="faq-answer">No ! Sorry free Cancellation is not available . It is Non-refundable .</div>
+            </div>
+
+
+
+
+
+        </div>
+    </section>
+
+    <!-- Footer (your existing footer code here) -->
+
+    <!-- JS -->
+    <script>
+        // Mobile menu toggle
+        document.getElementById("menu").onclick = function () {
+            document.querySelector(".navbar").classList.toggle("active");
+        }
+
+        // FAQ toggle
+        const faqQuestions = document.querySelectorAll(".faq-question");
+        faqQuestions.forEach(q => {
+            q.addEventListener("click", () => {
+                if (q.classList.contains("active")) {
+                    q.classList.remove("active");
+                    q.nextElementSibling.style.display = "none";
+                } else {
+                    document.querySelectorAll(".faq-question").forEach(btn => btn.classList.remove("active"));
+                    document.querySelectorAll(".faq-answer").forEach(ans => ans.style.display = "none");
+                    q.classList.add("active");
+                    q.nextElementSibling.style.display = "block";
+                }
+            });
+        });
+    </script>
+
+    <!--Fotter Start-->
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>quick links</h3> <a href="home.html"> <i class="fas fa-arrow-right"></i> home</a> <a
+                    href="about.html"> <i class="fas fa-arrow-right"></i> about</a> <a href="menu.html"> <i
+                        class="fas fa-arrow-right"></i> menu</a> <a href="blog.html"> <i class="fas fa-arrow-right"></i>
+                    blog</a> <a href="booking.html"> <i class="fas fa-arrow-right"></i> booking</a>
+            </div>
+            <div class="box">
+                <h3>extra links</h3> <a href="#"> <i class="fas fa-arrow-right"></i> my order</a> <a href="#"> <i
+                        class="fas fa-arrow-right"></i> my wishlist</a> <a href="#"> <i class="fas fa-arrow-right"></i>
+                    my favorite</a> <a href="#"> <i class="fas fa-arrow-right"></i> my account</a> <a href="#"> <i
+                        class="fas fa-arrow-right"></i> terms or use</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3> <a href="#"> <i class="fab fa-facebook-f"></i> facebook</a> <a href="#"> <i
+                        class="fab fa-twitter"></i> twitter</a> <a href="#"> <i class="fab fa-instagram"></i>
+                    instagram</a> <a href="#"> <i class="fab fa-linkedin"></i> linkedin</a> <a href="#"> <i
+                        class="fab fa-pinterest"></i> pinterest</a>
+            </div>
+            <div class="box">
+                <h3>Contact us</h3>
+                <p>+91 9326293274 / 9768665672</p>
+                <form action=""> <input type="email" placeholder="koladadvanture213@gamil.com"> <input type="submit"
+                        value="subscribe" class="btn"> </form>
+            </div>
+        </div>
+    </section>
+    <section class="credit"> Copy Rights Reserved @Shree Advantures </section> <!-- footer section ends -->
+    <!-- custom js link -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
